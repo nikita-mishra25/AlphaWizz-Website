@@ -1,0 +1,1208 @@
+* {
+    box-sizing: border-box;
+}
+body 
+{
+    margin: 0;
+    background: #ffffff;
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+/* --- LOGO --- */
+.logo-img 
+{
+    max-width: 11em;
+    height: auto;
+    background: black;
+    padding: 0.7em;
+    border-radius: 0.5em;
+    display: block;
+}
+
+/* MENU */
+.menu-link 
+{
+    font-size: 1rem;
+    color: black !important;
+    font-weight: 500;
+}
+.menu-link:hover 
+{
+    color: red !important;
+}
+/* ------- RESPONSIVE ------- */
+/* Tablet */
+@media (max-width: 992px) 
+{
+    .logo-img 
+    {
+        max-width: 9em;
+        padding: 0.6em;
+    }
+}
+
+/* Medium Mobile */
+@media (max-width: 768px) 
+{
+    .logo-img 
+    {
+        max-width: 7em;
+        padding: 0.5em;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 600px) 
+{
+    .logo-img 
+    {
+        max-width: 6.2em;
+        padding: 0.45em;
+    }
+}
+
+/* Extra Small */
+@media (max-width: 480px) 
+{
+    .logo-img 
+    {
+        max-width: 5.8em;
+        padding: 0.4em;
+        margin: 0 auto;
+    }
+}
+
+/* Ultra Small */
+@media (max-width: 360px) 
+{
+    .logo-img 
+    {
+        max-width: 5.2em;
+        padding: 0.35em;
+    }
+
+    .menu-link 
+    {
+        font-size: 0.8rem;
+    }
+}
+/* Hero-Section Css */
+
+.hero-wrapper 
+{
+    /* flex-direction: column-reverse;  */
+    /* text-align: center; */
+    gap: 2.5em;
+    padding: 2.5em 4%;
+    margin-right: 0.25em;
+}
+
+.hero-image img 
+{
+    width: 100%;
+    max-width: 28em;
+}
+
+.hero-left h3 
+{
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 1.13em;
+}
+
+.hero-left p 
+{
+    font-size: 1.05em;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 2em;
+}
+
+.hero-left button 
+{
+    font-size: 1em;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 0.5em;
+    padding: 0.75em 1.5em;
+    cursor: pointer;
+}
+.hero-left button:hover 
+{
+    background: #333;
+}
+
+.hero-image 
+{
+    text-align: right;
+}
+
+.hero-image img 
+{
+    max-width: 28em;
+    width: 100%;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+/* Tablet */
+@media (max-width: 992px) 
+{
+    .hero-wrapper 
+    {
+        padding: 4rem 0;
+    }
+
+    .hero-wrapper .row 
+    {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .hero-left h3 
+    {
+        font-size: 2.3em;
+    }
+
+    .hero-image img 
+    {
+        max-width: 24em;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) 
+{
+    .hero-wrapper 
+    {
+        flex-direction: column-reverse; 
+        text-align: center;
+        gap: 2.5em;
+        padding: 2.5em 4%;
+    }
+
+    .hero-wrapper .row 
+    {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .hero-image 
+    {
+        text-align: center !important;
+        margin-bottom: 2rem;
+    }
+
+    .hero-image img 
+    {
+        max-width: 20em;
+    }
+    .hero-left h3 
+    {
+        font-size: 2rem;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) 
+{
+    .hero-left h3 
+    {
+        font-size: 1.7em;
+    }
+
+    .hero-left p 
+    {
+        font-size: 0.95em;
+    }
+    .hero-image img 
+    {
+        max-width: 16em;
+    }
+}
+
+@media (max-width: 760px) 
+{
+    .hero-image 
+    {
+        order: -1 !important;
+    }
+}
+
+/* Socical Plateform section css */
+.social_plateform_section
+{
+    padding: 3em 0;
+    width: 100%;
+}
+.g-4 {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1.5rem;
+}
+
+/* Platforms Logo Section */
+.platforms-section {
+    padding: 3em 0;
+
+}
+.brand-logo 
+{
+    max-width: 8em;
+    opacity: 0.9;
+    transition: 0.3s ease;    
+}
+.brand-logo:hover 
+{
+    transform: scale(1.07);
+    opacity: 1;
+}
+/* Make Responsive */
+@media (max-width: 992px)
+ {
+    .brand-logo 
+    {
+        max-width: 7em;
+    }
+}
+/* Tablet */
+@media (max-width: 768px) 
+{
+    .brand-logo 
+    {
+        max-width: 6em;
+    }
+}
+@media (max-width: 480px) 
+{
+    .brand-logo 
+    {
+        max-width: 5em;
+    }
+}
+@media (max-width: 576px) {
+  .social_plateform_section .row {
+    flex-wrap: wrap !important;
+  }
+
+  .social_plateform_section .col-4 {
+    width: 33.33% !important;
+  }
+}
+
+
+
+/* service css */
+.services-wrapper {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 3em 4%;
+}
+
+/* ✅ FIXES EVERYTHING */
+.services {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.2rem;
+  flex-wrap: nowrap;    
+  width: 100%;
+}
+
+.srv-btn {
+  background: #66FF33;
+  border: none;
+  font-weight: bold;
+  font-size: 19px;
+  padding: 9px 30px;
+  border-radius: 5px;
+  white-space: nowrap;
+  flex-shrink: 0;         
+}
+
+.services-text {
+  font-size: 16px;
+  line-height: 22px;
+  color: #333;
+  flex: 1;
+  max-width: 700px;      
+}
+
+@media (max-width: 992px) {
+  .services {
+    flex-wrap: wrap;  
+  }
+  .services-text {
+    max-width: 100%;
+  }
+}
+
+/* ✅ MOBILE */
+@media (max-width: 600px) {
+  .services {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .srv-btn {
+    margin-bottom: 1em;
+  }
+
+  .services-text {
+    font-size: 15px;
+  }
+}
+
+/* ---SERVICE-CARDS-GRIS--- */
+.service-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 2em;
+}
+.service-card
+{
+    width: 100%;
+    height: 260px;
+    border-radius: 25px;
+    padding: 25px;
+    border: 2px solid #000;
+    box-shadow: 0 8px 20px rgba(233, 124, 124, 0.1);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+/* CARD Background color */
+.light-card { background: #e9e1e1c6; }
+.green-card { background: #66FF33; }
+.dark-card  { background: #0E0E0E; color: #fff; }
+
+.service-card h3 
+{
+    font-size: 22px;
+    font-weight: 700;
+    width: 60%;
+    line-height: 1.3em;
+    margin: 0;
+    z-index: 5;
+}
+.srv-img 
+{
+    width: 180px;
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+/* LEARN MORE BUTTON */
+.learn-btn {
+    position: absolute;
+    bottom: 20px;
+    left: 25px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.circle 
+{
+    width: 30px;
+    height: 30px;
+    background: #000 !important;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dark-text 
+{
+    color: #fff !important;
+}
+/* dark card ka white circle */
+.white-circle 
+{
+    background: #fff !important;
+}
+/* RESPONSIVE */
+
+/* REMOVE EXTRA SIDE SPACE */
+@media (max-width: 768px) {
+  .service-wrapper {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .row {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .col-md-6 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .service-card {
+    height: auto;
+    padding-bottom: 70px;
+    border-radius: 15px;
+  }
+
+  .srv-img {
+    position: relative;
+    transform: none;
+    margin: 20px auto 0 auto;
+    width: 70%;
+    max-width: 220px;
+  }
+
+  .service-card h3 {
+    width: 100%;
+    font-size: 20px;
+  }
+}
+
+/* ---SERVICE GRId CSS Closed--- */
+/* proposal section */
+.proposal-section 
+{
+    background-color:#e9e1e1c6;
+    padding: 2em;
+    border-radius: 1em;
+    max-width: 1320px;
+    margin: 3em auto 0 auto;
+    margin-top: -0.8;
+}
+.proposal-text 
+{
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+    margin-bottom: 4.8em; 
+}
+.proposal-text h3 
+{
+    margin: 0;
+    font-size: 1.8em;
+    font-weight: 600;
+    margin-bottom: 0.60em;font-family: Arial, Helvetica, sans-serif;
+}
+.proposal-text p 
+{
+    margin: 0;
+    text-align: left;
+    line-height: 1.4em;
+    margin-bottom: 1.90em; 
+
+}
+
+.proposal-img 
+{
+    width: 80%;
+    max-width: 18em;
+    object-fit: contain;
+    margin-top: -1em;  
+    margin-left: auto; 
+    /* display: block; */
+}
+/* BUTTON */
+.proposal-btn 
+{
+    background: black;
+    color: white;
+    padding: 0.7em 1.4em;
+    border-radius: 0.4em;
+    border: none;
+    cursor: pointer;
+    width: fit-content;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 1.60em; 
+
+}
+
+/* ---RESPONSIVE LAYOUT--- */
+
+@media(max-width:992px)
+{
+    .proposal-text
+    {
+        width: 60%;
+    }
+    .proposal-img
+{
+    max-width: 16em;
+    margin-top: -0.5em;
+}
+}
+@media (max-width: 768px) {
+    .proposal-img {
+        margin: 0 auto 1.5em;
+        width: 70%;
+        max-width: 14em;
+    }
+
+    .proposal-text {
+        text-align: center;
+        margin-top: 0;
+    }
+}
+@media (max-width: 480px) 
+{
+
+    .proposal-section 
+    {
+        padding: 1.4em 1.2em;
+    }
+
+    .proposal-text h3 
+    {
+        font-size: 1.4em;
+    }
+
+    .proposal-text p 
+    {
+        font-size: 0.95em;
+    }
+
+    .proposal-img 
+    {
+        max-width: 11.5em;
+    }
+}
+
+/* ---CASE-STUDY-SECTION--- */
+.case-studies 
+{
+    padding: 1em 4%;
+    max-width: 1380px;
+    margin:3em;
+}
+
+.cs-btn 
+{
+    background: #66FF33;
+    border: 2em;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TEXT */
+.case_study-text 
+{
+    font-size: 16px;
+    line-height: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) 
+{
+    .case-row 
+    {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6em;
+    }
+    .case_study-text 
+    {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) 
+{
+    .case-studies 
+    {
+        padding: 2em 6%;
+    }
+    .cs-btn 
+    {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+    .case_study-text 
+    {
+        font-size: 14.5px;
+    }
+}
+
+/* ---CASE STUDY CSS is CLOSED--- */
+
+
+/* ---CASE-STUDY-GRID SECTION-CSS--- */
+.caseStudy-grid {
+    background-color: black;
+    color: white;
+    border-radius: 1.2em;
+    padding: 2em;
+    max-width: 1350px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    height: auto;        /* ✅ FIXED */
+}
+
+/* Individual items */
+.csg-item {
+    padding: 1.5em;
+    position: relative;
+}
+
+/* Vertical divider for desktop only */
+.csg-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 1px;
+    background-color: white;
+}
+
+/* Text */
+.caseStudy-grid p {
+    font-size: 1em;
+    line-height: 1.4em;
+    margin-bottom: 1.5em;
+    word-wrap: break-word;
+    margin: 0;            /* ✅ FIXED */
+    width: auto;          /* ✅ FIXED */
+}
+
+/* Learn link */
+.learn {
+    color: #66FF33;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+}
+
+/* ✅ RESPONSIVE */
+@media (max-width: 768px) {
+    .caseStudy-grid {
+        flex-direction: column;
+        padding: 1.2em;
+        gap: 1.2em;
+    }
+
+    .csg-item {
+        padding: 0.5em 0;
+    }
+
+    .csg-item:not(:last-child)::after {
+        display: none;
+    }
+
+    .learn,
+    .caseStudy-grid p {
+        margin: 0;
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+    .caseStudy-grid {
+        padding: 0.8em;
+    }
+
+    .caseStudy-grid p {
+        font-size: 0.95em;
+        line-height: 1.3em;
+    }
+}
+
+/* ---CASE-STUDY-GRID SECTION  CSS CODE Is Closed--- */
+
+/* <!-- Our Working Process Section. --> */
+.working-process {
+    padding: 3em 2em;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+/* Title */
+.wp-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    background-color: #66FF33;
+    border-radius: 0.25em;
+    padding: 0.3em 0.6em;
+    display: inline-block;
+    margin: 0; 
+}
+
+/* Paragraph */
+.wp-text p {
+    font-size: 1.1rem;
+    line-height: 1.6rem;
+    margin: 0;
+}
+
+/* ✅ Tablet Fix */
+@media (max-width: 992px) {
+    .working-process {
+        padding: 2.2em 1.5em;
+    }
+
+    .wp-title {
+        font-size: 1.55rem;
+        text-align: left;
+    }
+}
+
+/* ✅ Mobile Fix */
+@media (max-width: 576px) {
+    .working-process {
+        padding: 1.5em 1em;
+    }
+
+    .wp-title {
+        font-size: 1.35rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    .wp-text p {
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.45rem;
+        margin-top: 0.6em;
+    }
+}
+
+/* ------ Responsive ------ */
+
+@media(max-width: 768px) 
+{
+    .working-process 
+    {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .wp-text p 
+    {
+        margin-top: 0.5em;
+    }
+}
+/* <!-- Our Working Process Section is closed. --> */
+
+/* <!-- working process section 01 - 06 css start --> */
+
+
+.working-wrapper 
+{
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px;
+}
+
+.wp-box 
+{
+    border-radius: 15px;
+    border: 1px solid #ddd !important;
+    background:#e0c9c9c6;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+/* Left content */
+.left 
+{
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+.left h3 
+{
+    font-size: 2em;
+    margin: 0;
+    font-weight: bold;
+}
+.left h6 
+{
+    margin: 0;
+    color: #444;
+}
+
+/* Icon (+ -) */
+.icon 
+{
+    margin-left: auto;
+    width: 30px;
+    height: 30px;
+    background: #eee;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7em;
+}
+.accordion-button.collapsed .icon::before 
+{
+    content: "+";
+}
+.accordion-button:not(.collapsed) .icon::before 
+{
+    content: "-";
+}
+
+/* Hide bootstrap default arrow */
+.accordion-button::after 
+{
+    display: none;
+}
+
+/* Line */
+.line 
+{
+    width: 100%;
+    height: 1px;
+    background: #000;
+    margin: 1em 0;
+}
+
+/* Green background when opened  */
+.accordion-button:not(.collapsed) 
+{
+    background: #66FF33 !important;
+    /* border-radius: 9px; */
+}
+.wp-box:not(.collapsed) 
+{
+    background: #66FF33 !important;
+    border-radius: 9px;
+}
+/* Removing default bootstrap grey line. */
+.accordion-button {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) 
+{
+    .left h3 { font-size: 1.6em; }
+}
+
+
+.accordion-button 
+{
+    border: none !important;
+    box-shadow: none !important;
+}
+
+ /* <!-- ---Start-Testimonials - Section--- --> */
+ .testimonials
+ {
+    margin: 2em 4%;
+    max-width: 1350px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 4.25em;
+ }
+ .testi-title
+ {
+    background-color: #66FF33;
+    font-size: 1.72em;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 0.3em;
+    padding: 0.2em 0.75em;
+    margin: 0;
+    white-space: nowrap;
+ }
+ .testi-text
+ {
+    margin: 0;
+    line-height: 1.4em;
+    font-size: 1em;
+    text-align: left;
+ }
+/* ---MAKE RESPONSIVE--- */
+@media(max-width:768)
+{
+    .testimonials
+    {
+        flex-direction: column !important;
+    }
+    .testi-text
+    {
+        font-size: 0.95em;
+    }
+}
+@media(max-width)
+{
+    .testi-title
+    {
+        font-size: 1.2em;
+        padding: 0.3em 0.8em;
+    }
+    .testi-text
+    {
+        font-size: 0.9em;
+        line-height: 1.3em;
+    }
+}
+ /* <!-- ---Closed-Testimonials - Section--- --> */
+
+  /* <!-- ---START-Testimonials-GRID - Section--- --> */
+  .testimonials-grid
+  {
+    position: relative;
+    margin-top: 1em;
+    margin-bottom: 4em;
+
+  }
+  .testimonials-grid .t-box
+  {
+    font-size: 1em;
+    padding: 1em;
+    border: 1px solid greenyellow;
+    border-radius: 1.5em;
+    background: transparent;
+  }
+  .t-name
+  {
+    color: #66FF33;
+    font-weight: bold;
+  }
+  .t-role
+  {
+    color: #ccc;
+    font-size: 0.85em;font-family: Arial, Helvetica, sans-serif;
+  }
+  /* ---MAKE-RESPONSIVE--- */
+  @media(min-width:992px)
+  {
+    .testimonials-grid .col-lg-4:not(:last-child)::after
+    {
+        content:"";
+        position: absolute;
+        right: 0;
+        top: 10%;
+        height: 80%;
+        width: 1px;
+        background: #333;
+  }
+}
+  /* <!-- ---CLOSED-Testimonials-GRID - Section--- --> */
+
+/* <!-- ---Start CONTACT US  css-CODE--- --> */
+.cu-title
+{   background: #66FF33;
+    padding: 0.2em 0.75em;
+    border-radius: 0.3em;
+    font-weight: 650;
+}
+/* <!-- ---Closed- CONTACT US  css-CODE--- --> */
+
+     /* <!-- ---Start CONTACT-WAPPER-SECTION--- --> */
+.contact-wrapper 
+{
+    max-width: 500px;
+    margin: auto;
+    padding: 1.8rem 1.8rem !important;
+    background: #f5f4f4eb !important;
+    border-radius: 1.5rem;
+    color: black;
+}
+
+/* FORM FIELDS */
+.contact-wrapper input,
+.contact-wrapper textarea 
+{
+    border-radius: 0.5em !important;
+    padding: 0.75em 0.75em;
+    border: 1px solid #555;
+    font-size: 0.75rem;
+    background: #f5f4f4eb;
+    color: rgb(101, 99, 99);
+    width: 40em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-wrapper input::placeholder,
+.contact-wrapper textarea::placeholder
+{
+    color: black;
+}
+
+.contact-wrapper label 
+{
+    font-weight: 550;
+    margin-bottom: 0.3rem;
+}
+
+/* BUTTON */
+.contact-wrapper button 
+{
+    font-size: 0.9rem;
+    border-radius: 0.5em;
+    width: 33.5em;
+    padding: 0.7em;
+    background: black;
+    color: white;
+}
+
+.contact-img-box 
+{
+    display: flex;
+    justify-content: flex-end;  
+}
+
+.contact-img-box img 
+{
+    width: 35% !important;       
+}
+
+/* MOBILE */
+@media(max-width: 768px) 
+{
+    .contact-wrapper {
+        max-width: 95%;
+        padding: 1.5rem !important;
+    }
+
+    .contact-img-box 
+    {
+        justify-content: center;  
+    }
+
+    .contact-img-box img {
+        width: 55% !important;
+    }
+}
+
+/* Start footer section css code */
+.footer 
+{
+    background: #0f1016;
+    color: white;
+    border-radius: 1.5rem;
+    padding: 2.5rem;
+}
+
+/* LOGO */
+.footer-logo 
+{
+    width: 11em;
+    display: block;
+    margin-bottom: 0.7em;
+}
+
+/* CONTACT BUTTON */
+.contact-btn 
+{
+    display: block;
+    width: fit-content;
+    background: #b8ff3d;
+    padding: 0.45em 1em;
+    border-radius: 0.35em;
+    border: none;
+    font-weight: bold;
+    margin-bottom: 1em;
+}
+
+/* MENU */
+.footer-menu 
+{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1.3em;
+    flex-wrap: wrap;
+}
+
+/* SOCIAL ICONS */
+.footer-icon img 
+{
+    width: 1.9em;
+    background: white;
+    border-radius: 45%;
+    padding: 0.4em;
+    margin-right: 0.5em;
+}
+
+/* SUBSCRIBE BOX */
+.subscribe-box 
+{
+    background: #1d1e24;
+    padding: 2.2em 2em;
+    border-radius: 1.2em;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    width: 90%;                 
+    margin-left: auto;
+    margin-right: 0;
+    margin-top: -10.5em;         
+}
+
+
+.subscribe-box input::placeholder 
+{
+    color: white !important;    
+}
+
+/* subscribe input */
+.subscribe-box input 
+{
+    background: transparent;
+    color: white;
+    border: 1px solid #666;
+    height: 3em;
+    padding-left: 1em;
+}
+
+/* button */
+.subscribe-box button 
+{
+    background: #b8ff3d;
+    font-weight: bold;
+    white-space: nowrap;
+    padding: 0.6em 1.5em;
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom 
+{
+    display: flex;
+    gap: 1.5em;
+    font-size: 0.85em;
+    margin-top: 1.8em;
+}
+
+.privacy 
+{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) 
+{
+    .subscribe-box 
+    {
+        width: 100%;
+        margin-top: 0.5em;
+        flex-direction: column;
+        padding: 1.2em;
+    }
+}

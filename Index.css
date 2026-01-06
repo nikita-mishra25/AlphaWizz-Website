@@ -1,0 +1,71 @@
+*
+{
+    box-sizing: border-box;
+    /* border:1em solid black; */
+}
+body
+{
+    margin: 0;
+    background: #ffffff;
+    font-family: 'Space Grotesk';
+    font-style: normal;
+    font-weight: 300 700;
+    font-display: swap;
+    }
+    .logo-img
+    {
+        width: 16em;
+        background: black;
+        padding: 0.8em;
+        border-radius: 0.5em;
+        display: block;
+    }
+    .menu-link
+    {
+        font-size: 1rem;
+        color: black!important;
+        font-weight: 500;
+    }
+    .menu-link:hover
+    {
+        color: red!important;
+    }
+    /* ----Make Responsive.--- */
+
+    /* Tablet- sets */
+    @media(max-width:992px)
+    {
+        .logo-img
+        {
+            width: 9em;
+        }
+    }
+    /* ---Medium Size Mobile--- */
+    @media(max-width:768px)
+    {
+        .logo-img
+        {
+            width: 7em;
+        }
+    }
+    /* ---Small Size Mobile--- */
+    @media(max-width:600px)
+    {
+        .logo-img
+        {
+            width:6.5em;
+        }
+    }
+    /* ---Extra Small Device--- */
+    @media(max-width:480px)
+    {
+        .logo-img
+        {
+            width: 6em;
+            margin: 0 auto;
+        }
+        .navbar-nav
+        {
+            gap:0.5em;
+        }
+    }
